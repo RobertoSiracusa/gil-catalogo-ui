@@ -1,0 +1,4 @@
+# El catálogo es data privada del proveedor — nunca al repo
+data/*.xlsm
+__pycache__/
+.env
